@@ -1,0 +1,13 @@
+**/bin/
+**/obj/
+**/node_modules/
+**/dist/
+
+.git/
+.idea/
+.vs/
+
+docs/
+tests/
+*.log
+*.user
